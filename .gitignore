@@ -1,0 +1,5 @@
+.env
+credentials.json
+config.js
+node_modules/
+sessions/
